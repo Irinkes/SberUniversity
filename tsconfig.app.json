@@ -22,7 +22,6 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
 
-    
     "paths": {
       "shared/*": ["./src/shared/*"],
       "entities/*": ["./src/entities/*"],
@@ -31,7 +30,6 @@
       "pages/*": ["./src/pages/*"],
       "app/*": ["./src/app/*"]
     }
-
   },
   "include": ["src"]
 }

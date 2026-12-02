@@ -1,39 +1,39 @@
 .card {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 16px;
-    background: #fff;
-    border: 1px solid #e5e7eb;
-    border-radius: 8px;
-    margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 12px;
 }
 
 .card h3 {
-    margin: 0;
-    font-size: 16px;
-    font-weight: 500;
-    color: #1f2937;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1f2937;
 }
 
 .card span {
-    font-size: 12px;
-    color: #2563eb;
-    background: #eff6ff;
-    padding: 4px 8px;
-    border-radius: 12px;
+  font-size: 12px;
+  color: #2563eb;
+  background: #eff6ff;
+  padding: 4px 8px;
+  border-radius: 12px;
 }
 
 .completed {
-    background: #f9fafb;
+  background: #f9fafb;
 }
 
 .completed h3 {
-    color: #9ca3af;
-    text-decoration: line-through;
+  color: #9ca3af;
+  text-decoration: line-through;
 }
 
 .completed span {
-    color: #15803d;
-    background: #dcfce7;
+  color: #15803d;
+  background: #dcfce7;
 }

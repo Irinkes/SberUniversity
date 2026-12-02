@@ -1,18 +1,38 @@
-import styles from './FilterButton.module.css';
+import styles from "./FilterButton.module.css";
 
-interface Props {
+type Option<T extends string> = {
+  value: T;
   label: string;
-  active: boolean;
-  onClick: () => void;
+};
+
+interface Props<T extends string> {
+  label: string;
+  value: T;
+  options: Option<T>[];
+  onChange: (value: T) => void;
 }
 
-export function FilterButton({ label, active, onClick }: Props) {
+export function FilterButton<T extends string>({
+  label,
+  value,
+  options,
+  onChange,
+}: Props<T>) {
   return (
-    <button
-      className={`${styles.button} ${active ? styles.active : ''}`}
-      onClick={onClick}
-    >
-      {label}
-    </button>
+    <label className={styles.wrapper}>
+      <span className={styles.label}>{label}</span>
+
+      <select
+        className={styles.select}
+        value={value}
+        onChange={(event) => onChange(event.target.value as T)}
+      >
+        {options.map((option) => (
+          <option key={option.value} value={option.value}>
+            {option.label}
+          </option>
+        ))}
+      </select>
+    </label>
   );
 }
