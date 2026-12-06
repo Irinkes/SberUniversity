@@ -3,7 +3,12 @@ import { TaskCard } from "entities/task";
 import { FilterButton } from "shared/index";
 import type { TaskListProps } from "../model/useTasks";
 
-export function TasksList({ tasks, filter, setFilter }: TaskListProps) {
+export function TasksList({
+  tasks,
+  filter,
+  setFilter,
+  removeTask,
+}: TaskListProps) {
   return (
     <div className={styles.tasks}>
       <div className={styles.filters}>
@@ -19,7 +24,7 @@ export function TasksList({ tasks, filter, setFilter }: TaskListProps) {
         />
       </div>
       {tasks.map((task) => (
-        <TaskCard key={task.id} task={task} />
+        <TaskCard key={task.id} task={task} removeTask={removeTask} />
       ))}
     </div>
   );
