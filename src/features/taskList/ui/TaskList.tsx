@@ -1,7 +1,7 @@
 import styles from "./TaskList.module.css";
 import { TaskCard } from "entities/task";
 import { FilterButton } from "shared/index";
-import type { TaskListProps } from "../model/useTasks";
+import type { TaskListProps } from "../model/types";
 
 export function TasksList({
   tasks,
