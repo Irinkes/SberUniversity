@@ -3,3 +3,9 @@ export interface Task {
   title: string;
   completed: boolean;
 }
+
+export interface User {
+  id: string;
+  age: string;
+  firstName: string;
+}
